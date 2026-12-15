@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Media e-learning interaktif untuk mempelajari penggunaan presensi digital.">
+  <title>Presensi Digital | E-Learning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#beranda" aria-label="Presensi Digital beranda">
+      <span class="brand-mark"><span class="icon">✓</span></span>
+      <span><strong>Presensi<span>Ku</span></strong><small>LEARNING SPACE</small></span>
+    </a>
+    <div class="side-label">MENU PEMBELAJARAN</div>
+    <nav class="nav-menu" aria-label="Navigasi utama">
+      <a href="#beranda" class="nav-link active" data-section="beranda"><span>⌂</span> Beranda</a>
+      <a href="#tujuan" class="nav-link" data-section="tujuan"><span>◎</span> Tujuan belajar</a>
+      <a href="#materi" class="nav-link" data-section="materi"><span>▤</span> Materi</a>
+      <a href="#simulasi" class="nav-link" data-section="simulasi"><span>▣</span> Simulasi</a>
+      <a href="#aktivitas" class="nav-link" data-section="aktivitas"><span>✦</span> Aktivitas</a>
+      <a href="#evaluasi" class="nav-link" data-section="evaluasi"><span>✎</span> Evaluasi</a>
+      <a href="#penutup" class="nav-link" data-section="penutup"><span>⚑</span> Rangkuman</a>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="help-card"><div class="help-icon">?</div><strong>Butuh bantuan?</strong><p>Gunakan menu di samping untuk berpindah materi.</p><a href="#petunjuk">Lihat petunjuk →</a></div>
+      <div class="profile-mini"><div class="avatar">PD</div><div><strong>Peserta Belajar</strong><small>Mode pembelajaran</small></div></div>
+    </div>
+  </aside>
+
+  <main class="main-area">
+    <header class="topbar">
+      <button class="mobile-menu" id="menuToggle" aria-label="Buka menu">☰</button>
+      <div class="breadcrumb">Ruang belajar <span>/</span> <strong id="currentPage">Beranda</strong></div>
+      <div class="top-actions"><span class="status-dot"></span><span class="status-text">Belajar mandiri</span><button class="top-avatar" title="Profil">PD</button></div>
+    </header>
+
+    <div class="content-wrap">
+      <section class="page-section active" id="beranda">
+        <div class="hero">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="spark">✦</span> E-LEARNING INTERAKTIF</div>
+            <h1>Kelola kehadiran,<br><em>lebih praktis</em> dengan<br>Presensi Digital.</h1>
+            <p>Pelajari cara menggunakan sistem presensi digital melalui materi singkat, simulasi, dan latihan interaktif.</p>
+            <div class="hero-buttons"><a class="btn btn-primary" href="#tujuan">Mulai belajar <span>→</span></a><a class="btn btn-ghost" href="#petunjuk">Cara menggunakan</a></div>
+            <div class="hero-meta"><span><b>◷</b> 15–20 menit</span><span><b>▣</b> 7 bagian belajar</span><span><b>✓</b> Kuis interaktif</span></div>
+          </div>
+          <div class="hero-art" aria-label="Ilustrasi presensi digital">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="float-card float-check"><span class="check-circle">✓</span><div><b>Presensi berhasil</b><small>Kehadiran tercatat</small></div></div>
+            <div class="phone">
+              <div class="phone-notch"></div><div class="phone-head"><span>09:41</span><span>●●●</span></div>
+              <div class="phone-content"><div class="phone-greet">Selamat pagi!</div><b class="phone-title">Presensi Kelas</b><div class="phone-course">Pemrograman Web · PTI A</div><div class="phone-date">Senin, 16 Desember 2026</div><div class="phone-status"><span>●</span> Belum melakukan presensi</div><div class="phone-button">HADIR SEKARANG</div><div class="phone-foot"><span>⌂</span><span>▣</span><span>♙</span></div></div>
+            </div>
+            <div class="float-card float-secure"><span class="secure-icon">⌑</span><div><b>Data tercatat</b><small>Aman dan terorganisir</small></div></div>
+            <div class="decor-dot dot-a"></div><div class="decor-dot dot-b"></div>
+          </div>
+        </div>
+        <div class="welcome-row"><div><div class="section-kicker">MULAI DARI SINI</div><h2>Selamat datang di ruang belajar!</h2><p class="muted">Ikuti setiap bagian secara berurutan agar kamu memahami konsep dan langkah penggunaan presensi digital.</p></div><div class="progress-card"><div class="progress-top"><span>Progres belajar</span><b id="progressPercent">0%</b></div><div class="progress-track"><span id="progressBar"></span></div><small id="progressText">Belum ada bagian yang diselesaikan</small></div></div>
+        <div class="quick-grid">
+          <a class="quick-card" href="#tujuan"><span class="quick-icon purple">◎</span><b>Tujuan belajar</b><small>Ketahui kompetensi yang akan dicapai</small><span class="card-arrow">↗</span></a>
+          <a class="quick-card" href="#materi"><span class="quick-icon blue">▤</span><b>Materi inti</b><small>Kenali konsep dan manfaat presensi digital</small><span class="card-arrow">↗</span></a>
+          <a class="quick-card" href="#simulasi"><span class="quick-icon green">▣</span><b>Simulasi</b><small>Ikuti tahapan melakukan presensi</small><span class="card-arrow">↗</span></a>
+          <a class="quick-card" href="#evaluasi"><span class="quick-icon orange">✎</span><b>Uji pemahaman</b><small>Kerjakan kuis dan lihat hasilmu</small><span class="card-arrow">↗</span></a>
+        </div>
+        <div class="identity-strip"><div><span class="section-kicker">IDENTITAS PROYEK</span><b>Informatika / Literasi Digital · Mahasiswa</b><small>Nama Kelompok / Nama Mahasiswa — Nama Universitas</small></div><span class="tag">MEDIA E-LEARNING</span></div>
+      </section>
+
+      <section class="page-section" id="petunjuk">
+        <div class="page-heading"><div class="section-kicker">PANDUAN PENGGUNA</div><h1>Petunjuk penggunaan</h1><p>Kenali cara belajar menggunakan aplikasi ini.</p></div>
+        <div class="content-card"><div class="steps-list">
+          <div class="instruction"><span>01</span><div><b>Gunakan menu navigasi</b><p>Pilih bagian Beranda, Tujuan Belajar, Materi, Simulasi, Aktivitas, Evaluasi, atau Rangkuman.</p></div></div>
+          <div class="instruction"><span>02</span><div><b>Pelajari materi secara berurutan</b><p>Baca penjelasan dan amati contoh sebelum melanjutkan ke aktivitas.</p></div></div>
+          <div class="instruction"><span>03</span><div><b>Ikuti aktivitas dan simulasi</b><p>Jawab pertanyaan pemantik dan praktikkan urutan presensi pada simulasi.</p></div></div>
+          <div class="instruction"><span>04</span><div><b>Kerjakan evaluasi</b><p>Pilih satu jawaban pada setiap soal, lalu tekan tombol periksa jawaban untuk melihat skor dan umpan balik.</p></div></div>
+        </div><a class="btn btn-primary" href="#tujuan">Lanjut ke tujuan belajar →</a></div>
+      </section>
+
+      <section class="page-section" id="tujuan">
+        <div class="page-heading"><div class="section-kicker">01 / ARAH PEMBELAJARAN</div><h1>Tujuan pembelajaran</h1><p>Setelah menyelesaikan pembelajaran ini, peserta didik diharapkan mampu:</p></div>
+        <div class="objective-grid">
+          <div class="objective-card"><span class="objective-number">01</span><div class="objective-icon purple">⌕</div><h3>Menjelaskan konsep</h3><p>Menjelaskan pengertian presensi digital dan perbedaannya dengan presensi manual.</p></div>
+          <div class="objective-card"><span class="objective-number">02</span><div class="objective-icon blue">◇</div><h3>Mengidentifikasi fitur</h3><p>Mengidentifikasi fitur dan manfaat sistem presensi digital dalam kegiatan pembelajaran.</p></div>
+          <div class="objective-card"><span class="objective-number">03</span><div class="objective-icon green">✓</div><h3>Mempraktikkan langkah</h3><p>Mengurutkan dan mempraktikkan langkah melakukan presensi digital dengan benar.</p></div>
+          <div class="objective-card"><span class="objective-number">04</span><div class="objective-icon orange">♧</div><h3>Bersikap bertanggung jawab</h3><p>Menunjukkan sikap jujur dan bertanggung jawab dalam menggunakan sistem presensi.</p></div>
+        </div>
+        <div class="callout"><span>✦</span><div><b>Target keberhasilan</b><p>Peserta didik memperoleh nilai minimal 70 pada evaluasi dan mampu menjelaskan kembali alur presensi digital.</p></div></div>
+        <div class="section-actions"><a class="btn btn-primary" href="#materi">Pelajari materi →</a></div>
+      </section>
+
+      <section class="page-section" id="materi">
+        <div class="page-heading"><div class="section-kicker">02 / MATERI PEMBELAJARAN</div><h1>Mengenal presensi digital</h1><p>Pahami konsep dasarnya sebelum mencoba simulasi.</p></div>
+        <div class="content-card material-intro"><div><span class="pill">MATERI 1</span><h2>Apa itu presensi digital?</h2><p>Presensi digital adalah proses pencatatan kehadiran menggunakan perangkat dan sistem elektronik, seperti aplikasi web, aplikasi mobile, atau platform pembelajaran. Pengguna dapat melakukan konfirmasi kehadiran melalui akun yang telah terdaftar.</p><p>Data kehadiran tersimpan secara digital sehingga lebih mudah dikelola, ditinjau, dan direkap oleh pihak yang berwenang.</p></div><div class="material-illustration"><div class="doc-illustration"><div class="doc-top"><span></span><span></span><span></span></div><div class="doc-title-line"></div><div class="doc-line"></div><div class="doc-line short"></div><div class="doc-check">✓</div><div class="doc-line"></div><div class="doc-line short"></div></div><span class="illustration-caption">CATATAN KEHADIRAN DIGITAL</span></div></div>
+        <div class="section-subhead"><div><span class="section-kicker">MATERI 2</span><h2>Fitur dan manfaat</h2></div></div>
+        <div class="feature-grid">
+          <div class="feature-card"><span class="feature-icon blue">◷</span><b>Pencatatan waktu</b><p>Mencatat waktu kehadiran sesuai sistem yang digunakan.</p></div>
+          <div class="feature-card"><span class="feature-icon purple">▤</span><b>Rekap otomatis</b><p>Memudahkan pengelolaan dan pemeriksaan data kehadiran.</p></div>
+          <div class="feature-card"><span class="feature-icon green">⌕</span><b>Akses informasi</b><p>Pengguna dapat melihat status kehadiran melalui akun.</p></div>
+          <div class="feature-card"><span class="feature-icon orange">♧</span><b>Efisiensi</b><p>Mengurangi proses pencatatan manual dan penggunaan kertas.</p></div>
+        </div>
+        <div class="section-subhead"><div><span class="section-kicker">MATERI 3</span><h2>Hal yang perlu diperhatikan</h2></div></div>
+        <div class="content-card tips-card"><div class="tip-row"><span>01</span><p>Pastikan perangkat dan koneksi internet tersedia jika sistem membutuhkannya.</p></div><div class="tip-row"><span>02</span><p>Gunakan akun pribadi dan jangan membagikan kata sandi kepada orang lain.</p></div><div class="tip-row"><span>03</span><p>Periksa kembali status kehadiran setelah menekan tombol konfirmasi.</p></div><div class="tip-row"><span>04</span><p>Lakukan presensi secara jujur sesuai aturan yang berlaku.</p></div></div>
+        <div class="section-actions"><a class="btn btn-primary" href="#simulasi">Coba simulasi →</a></div>
+      </section>
+
+      <section class="page-section" id="simulasi">
+        <div class="page-heading"><div class="section-kicker">03 / DEMONSTRASI LANGKAH</div><h1>Simulasi penggunaan</h1><p>Susun dan ikuti alur umum penggunaan sistem presensi digital.</p></div>
+        <div class="simulation-layout"><div class="sim-phone-wrap"><div class="sim-phone"><div class="sim-phone-notch"></div><div class="sim-screen"><div class="sim-brand">Presensi<span>Ku</span></div><div class="sim-step-label" id="simStepLabel">LANGKAH 1 DARI 5</div><div class="sim-screen-icon" id="simIcon">▣</div><h3 id="simTitle">Buka aplikasi</h3><p id="simDescription">Akses aplikasi atau situs presensi yang digunakan oleh institusi.</p><div class="sim-action" id="simAction">Buka aplikasi</div><div class="sim-dots" id="simDots"><i class="selected"></i><i></i><i></i><i></i><i></i></div></div></div></div>
+          <div class="sim-controls"><span class="pill">SIMULASI INTERAKTIF</span><h2>Ikuti setiap langkah</h2><p class="muted">Tekan tombol berikutnya untuk melihat tahapan satu per satu.</p><div class="sim-step-list" id="simStepList"><div class="sim-step active"><span>1</span><b>Buka aplikasi</b></div><div class="sim-step"><span>2</span><b>Masuk akun</b></div><div class="sim-step"><span>3</span><b>Pilih kelas</b></div><div class="sim-step"><span>4</span><b>Konfirmasi hadir</b></div><div class="sim-step"><span>5</span><b>Periksa status</b></div></div><div class="sim-buttons"><button class="btn btn-ghost" id="simPrev" disabled>← Sebelumnya</button><button class="btn btn-primary" id="simNext">Berikutnya →</button></div><div class="sim-feedback" id="simFeedback">Langkah 1: mulai dengan membuka aplikasi presensi resmi.</div></div></div>
+        <div class="note-box"><b>Catatan:</b> Ini merupakan simulasi alur umum. Tampilan dan urutan sebenarnya dapat berbeda sesuai aplikasi presensi yang digunakan oleh sekolah atau perguruan tinggi.</div>
+        <div class="section-actions"><a class="btn btn-primary" href="#aktivitas">Lanjut ke aktivitas →</a></div>
+      </section>
+
+      <section class="page-section" id="aktivitas">
+        <div class="page-heading"><div class="section-kicker">04 / AKTIVITAS PESERTA DIDIK</div><h1>Yuk, berpikir dan mencoba!</h1><p>Jawab pertanyaan pemantik dan susun urutan langkah dengan benar.</p></div>
+        <div class="activity-card"><div class="activity-label">PERTANYAAN PEMANTIK</div><h2>Bayangkan kamu sudah berada di kelas, tetapi belum tercatat hadir. Apa tindakan yang paling tepat?</h2><div class="choice-list" id="warmupChoices"><button class="choice" data-correct="false"><span>A</span> Meminta teman melakukan presensi atas nama kita.</button><button class="choice" data-correct="true"><span>B</span> Membuka sistem presensi dan melakukan konfirmasi melalui akun sendiri.</button><button class="choice" data-correct="false"><span>C</span> Membiarkan status kehadiran tanpa memeriksa kembali.</button></div><div class="answer-feedback" id="warmupFeedback" aria-live="polite">Pilih salah satu jawaban untuk melihat umpan balik.</div></div>
+        <div class="content-card ordering-card"><div class="section-subhead"><div><span class="section-kicker">LATIHAN MENGURUTKAN</span><h2>Susun langkah presensi</h2><p class="muted">Pilih nomor urutan untuk setiap langkah sesuai alur yang benar.</p></div></div><div id="orderingList" class="ordering-list"></div><button class="btn btn-primary" id="checkOrder">Periksa urutan</button><div id="orderFeedback" class="answer-feedback" aria-live="polite">Selesaikan urutan lalu periksa jawabanmu.</div></div>
+        <div class="section-actions"><a class="btn btn-primary" href="#evaluasi">Lanjut ke evaluasi →</a></div>
+      </section>
+
+      <section class="page-section" id="evaluasi">
+        <div class="page-heading"><div class="section-kicker">05 / EVALUASI PEMBELAJARAN</div><h1>Uji pemahamanmu</h1><p>Jawab seluruh pertanyaan berikut. Pilih satu jawaban yang paling tepat.</p></div>
+        <div class="quiz-top"><div><span class="pill">5 SOAL PILIHAN GANDA</span><h2>Latihan evaluasi</h2></div><div class="quiz-count" id="quizCount">0 / 5 dijawab</div></div>
+        <div id="quizContainer" class="quiz-container"></div>
+        <div class="quiz-submit-row"><button class="btn btn-primary" id="submitQuiz">Periksa jawaban</button><button class="btn btn-ghost" id="resetQuiz">Ulangi kuis</button></div>
+        <div class="result-panel" id="quizResult" hidden aria-live="polite"><div class="result-medal">★</div><div><span class="section-kicker">HASIL EVALUASI</span><h2 id="resultTitle">Hasil belajarmu</h2><p id="resultScore"></p><p id="resultMessage"></p></div></div>
+      </section>
+
+      <section class="page-section" id="penutup">
+        <div class="finish-hero"><div class="finish-icon">✓</div><span class="section-kicker">PEMBELAJARAN SELESAI</span><h1>Kerja bagus! Kamu telah menyelesaikan materi.</h1><p>Semoga kamu semakin memahami penggunaan presensi digital secara tepat dan bertanggung jawab.</p><a class="btn btn-primary" href="#beranda">Kembali ke beranda ↗</a></div>
+        <div class="section-subhead"><div><span class="section-kicker">RANGKUMAN</span><h2>Ingat kembali poin pentingnya</h2></div></div>
+        <div class="summary-list"><div><span>01</span><p>Presensi digital adalah pencatatan kehadiran melalui perangkat dan sistem elektronik.</p></div><div><span>02</span><p>Manfaatnya antara lain membantu pencatatan, rekap data, akses informasi, dan efisiensi.</p></div><div><span>03</span><p>Langkah umum meliputi membuka aplikasi, masuk akun, memilih kelas, melakukan konfirmasi, dan memeriksa status.</p></div><div><span>04</span><p>Gunakan sistem secara jujur, jaga keamanan akun, dan ikuti aturan institusi.</p></div></div>
+        <div class="reflection-card"><span class="section-kicker">REFLEKSI DIRI</span><h2>Apa hal baru yang kamu pelajari?</h2><textarea id="reflection" placeholder="Tuliskan refleksi singkatmu di sini..."></textarea><button class="btn btn-primary" id="saveReflection">Simpan refleksi</button><span id="reflectionStatus" class="muted"></span></div>
+      </section>
+    </div>
+    <footer class="footer"><span>© 2026 PresensiKu · Media pembelajaran interaktif</span><span>Dibuat untuk kegiatan pembelajaran</span></footer>
+  </main>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>
